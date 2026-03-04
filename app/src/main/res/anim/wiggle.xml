@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wiggle/wave animation for the mascot character -->
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+    <rotate
+        android:fromDegrees="-8"
+        android:toDegrees="8"
+        android:pivotX="50%"
+        android:pivotY="100%"
+        android:duration="150"
+        android:repeatCount="5"
+        android:repeatMode="reverse"
+        android:interpolator="@android:anim/linear_interpolator"/>
+</set>

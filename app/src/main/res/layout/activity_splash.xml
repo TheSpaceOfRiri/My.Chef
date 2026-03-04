@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPLASH SCREEN
+    ═══════════════
+    🎨 CUSTOMIZE:
+    • Replace @drawable/splash_background with your own background image
+    • Replace @drawable/ic_mascot_chibi with the chibi chef PNG from the uploads
+    • Replace @drawable/logo_text with your app logo if you have one
+    • Lottie animation: add a .json file from lottiefiles.com to res/raw/ and set app:lottie_rawRes
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primary">
+
+    <!-- 🎨 BACKGROUND IMAGE — Replace with your own art -->
+    <ImageView
+        android:id="@+id/splash_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/splash_background"
+        android:contentDescription="background"
+        android:alpha="0.3"/>
+    <!-- ☝️ Add your background drawable: res/drawable/splash_background.png -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp">
+
+        <!-- 🎨 CHIBI MASCOT — Replace with your chibi chef image -->
+        <ImageView
+            android:id="@+id/splash_mascot"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:src="@drawable/ic_mascot_chibi"
+            android:contentDescription="Chef Chibi mascot"
+            android:scaleType="fitCenter"/>
+        <!-- ☝️ Place your chibi PNG at: res/drawable/ic_mascot_chibi.png -->
+
+        <!-- OR use Lottie animation instead of static image -->
+        <!--
+        <com.airbnb.android.lottie.LottieAnimationView
+            android:id="@+id/splash_lottie"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            app:lottie_rawRes="@raw/chef_animation"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true"/>
+        -->
+
+        <!-- App Name -->
+        <TextView
+            android:id="@+id/splash_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textColor="@color/white"
+            android:textSize="48sp"
+            android:fontFamily="@font/biscuit_glitch"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Tagline -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/tagline"
+            android:textColor="@color/secondary"
+            android:textSize="14sp"
+            android:fontFamily="@font/biscuit_glitch"
+            android:gravity="center"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Loading indicator -->
+        <ProgressBar
+            android:id="@+id/splash_progress"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="48dp"
+            android:indeterminateTint="@color/white"/>
+
+    </LinearLayout>
+</FrameLayout>

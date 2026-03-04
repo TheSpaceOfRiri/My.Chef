@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    🎨 CHIBI MASCOT PLACEHOLDER
+    Replace this file with your actual chibi chef PNG:
+    1. Take the chibi image from the uploads (1772615627449_image.png)
+    2. Copy it to res/drawable/ named "ic_mascot_chibi.png"
+    3. Delete this XML file
+    The app will use your chibi character everywhere!
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp" android:height="100dp"
+    android:viewportWidth="100" android:viewportHeight="100">
+    <!-- Chef hat -->
+    <path android:fillColor="#FFFFFF" android:pathData="M30,45 Q30,20 50,20 Q70,20 70,45 Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M20,45 Q20,35 30,35 L70,35 Q80,35 80,45 L80,50 L20,50 Z"/>
+    <!-- Face -->
+    <circle android:fillColor="#FFE0BD" android:cx="50" android:cy="62" android:r="20"/>
+    <!-- Eyes -->
+    <circle android:fillColor="#3E2723" android:cx="44" android:cy="60" android:r="3"/>
+    <circle android:fillColor="#3E2723" android:cx="56" android:cy="60" android:r="3"/>
+    <!-- Smile -->
+    <path android:strokeColor="#FF6B35" android:strokeWidth="2"
+        android:pathData="M44,68 Q50,74 56,68" android:fillColor="#00000000"/>
+    <!-- Body (apron) -->
+    <path android:fillColor="#795548" android:pathData="M30,80 L35,78 L50,82 L65,78 L70,80 L70,100 L30,100 Z"/>
+    <!-- Red scarf -->
+    <path android:fillColor="#F44336" android:pathData="M38,78 L50,82 L62,78 L58,85 L50,87 L42,85 Z"/>
+</vector>

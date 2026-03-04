@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    PROFILE & SETTINGS SCREEN
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header with mascot waving -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@color/primary"
+            android:padding="24dp">
+
+            <!-- 🎨 MASCOT waving goodbye — add ic_mascot_wave.png to drawable -->
+            <ImageView
+                android:id="@+id/profile_mascot"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/ic_mascot_chibi"
+                android:contentDescription="mascot waving"
+                android:scaleType="fitCenter"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/profile_title"
+                android:fontFamily="@font/biscuit_glitch"
+                android:textColor="@color/white"
+                android:textSize="22sp"
+                android:layout_marginTop="12dp"/>
+        </LinearLayout>
+
+        <!-- Settings items -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Dietary preferences -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🥗 Dietary Preferences"
+                android:fontFamily="@font/biscuit_glitch" android:textSize="18sp"
+                android:textColor="@color/text_primary" android:layout_marginBottom="12dp"/>
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/dietary_chips"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp">
+                <com.google.android.material.chip.Chip android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="🌱 Vegetarian"
+                    android:fontFamily="@font/biscuit_glitch" android:checkable="true"/>
+                <com.google.android.material.chip.Chip android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="🌿 Vegan"
+                    android:fontFamily="@font/biscuit_glitch" android:checkable="true"/>
+                <com.google.android.material.chip.Chip android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="🥑 Keto"
+                    android:fontFamily="@font/biscuit_glitch" android:checkable="true"/>
+                <com.google.android.material.chip.Chip android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="🌾 Gluten-Free"
+                    android:fontFamily="@font/biscuit_glitch" android:checkable="true"/>
+            </com.google.android.material.chip.ChipGroup>
+
+            <!-- Notifications -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="🔔 Expiry Notifications"
+                    android:fontFamily="@font/biscuit_glitch" android:textSize="16sp"
+                    android:textColor="@color/text_primary"/>
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/switch_notifications"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true"/>
+            </LinearLayout>
+
+            <!-- Cute theme -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:layout_marginBottom="32dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="🎨 Cute Theme"
+                    android:fontFamily="@font/biscuit_glitch" android:textSize="16sp"
+                    android:textColor="@color/text_primary"/>
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/switch_theme"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true"/>
+            </LinearLayout>
+
+            <!-- App version -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="MyChef v1.0 — Made with ❤️"
+                android:fontFamily="@font/biscuit_glitch" android:textSize="12sp"
+                android:textColor="@color/text_hint"
+                android:layout_gravity="center_horizontal"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

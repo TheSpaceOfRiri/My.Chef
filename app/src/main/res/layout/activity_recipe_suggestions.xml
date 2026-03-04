@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    RECIPE SUGGESTIONS SCREEN
+    ═══════════════════════════
+    🎨 CUSTOMIZE:
+    • Recipe card thumbnails are set in RecipeAdapter.java
+    • Add your food images to res/drawable/ as recipe_*.png
+-->
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/primary"
+            app:title="@string/recipes_title"
+            app:titleTextColor="@color/white"
+            app:navigationIcon="@drawable/ic_back"
+            app:navigationIconTint="@color/white"/>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <!-- Mascot speech bubble -->
+        <androidx.cardview.widget.CardView
+            style="@style/MyChef.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            app:cardBackgroundColor="@color/primary_light">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="12dp"
+                android:gravity="center_vertical">
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_mascot_chibi"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="mascot"/>
+                <TextView
+                    android:id="@+id/recipe_mascot_speech"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/mascot_recipe_found"
+                    android:fontFamily="@font/biscuit_glitch"
+                    android:textSize="13sp"
+                    android:textColor="@color/white"
+                    android:layout_marginStart="10dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Filter chips -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:scrollbars="none">
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/filter_chips"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <com.google.android.material.chip.Chip android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="All"
+                    android:fontFamily="@font/biscuit_glitch" android:checkable="true" android:checked="true"/>
+                <com.google.android.material.chip.Chip android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Quick &lt;30min"
+                    android:fontFamily="@font/biscuit_glitch" android:checkable="true"/>
+                <com.google.android.material.chip.Chip android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Vegetarian"
+                    android:fontFamily="@font/biscuit_glitch" android:checkable="true"/>
+                <com.google.android.material.chip.Chip android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Use Expiring"
+                    android:fontFamily="@font/biscuit_glitch" android:checkable="true"/>
+            </com.google.android.material.chip.ChipGroup>
+        </HorizontalScrollView>
+
+        <!-- Recipe list -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recipes_recycler"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:padding="16dp"
+            android:clipToPadding="false"/>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

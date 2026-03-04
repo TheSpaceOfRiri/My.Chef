@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary palette - warm kitchen tones -->
+    <color name="primary">#FF6B35</color>
+    <color name="primary_dark">#E85D2F</color>
+    <color name="primary_light">#FFB347</color>
+    <color name="secondary">#FFF3E0</color>
+    <color name="accent">#FF8C69</color>
+
+    <!-- Background -->
+    <color name="background">#FFFDF8</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="surface">#FFF8F0</color>
+
+    <!-- Text -->
+    <color name="text_primary">#3E2723</color>
+    <color name="text_secondary">#795548</color>
+    <color name="text_hint">#BCAAA4</color>
+
+    <!-- Status colors for expiry -->
+    <color name="expiry_safe">#4CAF50</color>
+    <color name="expiry_warning">#FFC107</color>
+    <color name="expiry_danger">#F44336</color>
+
+    <!-- Ingredient category colors -->
+    <color name="cat_veggie">#66BB6A</color>
+    <color name="cat_dairy">#42A5F5</color>
+    <color name="cat_spice">#FF7043</color>
+    <color name="cat_grain">#FFA726</color>
+    <color name="cat_protein">#EC407A</color>
+
+    <!-- White / neutral -->
+    <color name="white">#FFFFFF</color>
+    <color name="divider">#F5E6D3</color>
+    <color name="shadow">#1A000000</color>
+</resources>

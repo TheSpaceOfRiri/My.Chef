@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    RECIPE CARD ITEM
+    ══════════════════
+    🎨 CUSTOMIZE:
+    • recipe_thumbnail: Set food image in adapter (use Glide)
+    • Add food images to res/drawable/ or load from URL
+-->
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/MyChef.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Food Image -->
+        <!-- 🎨 FOOD PHOTO: Add food images to res/drawable/ as recipe_1.png, recipe_2.png etc. -->
+        <ImageView
+            android:id="@+id/recipe_thumbnail"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:src="@drawable/recipe_placeholder"
+            android:scaleType="centerCrop"
+            android:contentDescription="recipe image"/>
+
+        <!-- Bookmark button over image -->
+        <ImageView
+            android:id="@+id/btn_bookmark"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginTop="-160dp"
+            android:layout_gravity="end"
+            android:src="@drawable/ic_favorite"
+            android:tint="@color/white"
+            android:contentDescription="save recipe"
+            android:background="@drawable/circle_background"
+            android:backgroundTint="@color/expiry_danger"
+            android:padding="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <!-- Recipe name -->
+            <TextView
+                android:id="@+id/recipe_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tomato Pasta"
+                android:fontFamily="@font/biscuit_glitch"
+                android:textSize="17sp"
+                android:textColor="@color/text_primary"/>
+
+            <!-- Tags row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="6dp">
+
+                <TextView
+                    android:id="@+id/recipe_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⏱️ 25 min"
+                    android:fontFamily="@font/biscuit_glitch"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_secondary"
+                    android:layout_marginEnd="12dp"/>
+
+                <TextView
+                    android:id="@+id/recipe_difficulty"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⭐ Easy"
+                    android:fontFamily="@font/biscuit_glitch"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_secondary"
+                    android:layout_marginEnd="12dp"/>
+
+                <TextView
+                    android:id="@+id/recipe_cuisine"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🌍 Italian"
+                    android:fontFamily="@font/biscuit_glitch"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_secondary"/>
+            </LinearLayout>
+
+            <!-- Pantry match info -->
+            <TextView
+                android:id="@+id/recipe_pantry_match"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="✅ Using 4 items from pantry"
+                android:fontFamily="@font/biscuit_glitch"
+                android:textSize="12sp"
+                android:textColor="@color/expiry_safe"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:id="@+id/recipe_missing"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🛒 Missing: olive oil"
+                android:fontFamily="@font/biscuit_glitch"
+                android:textSize="12sp"
+                android:textColor="@color/expiry_warning"
+                android:layout_marginTop="2dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

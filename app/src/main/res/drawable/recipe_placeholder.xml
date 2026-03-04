@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    🎨 RECIPE THUMBNAIL PLACEHOLDER
+    Replace with real food photos named:
+      - recipe_pasta.png
+      - recipe_stirfry.png
+      - recipe_eggs.png
+      - recipe_smoothie.png
+      - recipe_soup.png
+    All placed in res/drawable/
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#FFF3E0"/>
+    <corners android:radius="16dp"/>
+</shape>

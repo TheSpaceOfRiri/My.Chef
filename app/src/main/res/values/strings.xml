@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyChef</string>
+    <string name="tagline">Cook smarter, waste less, and have fun!</string>
+
+    <!-- Splash -->
+    <string name="splash_loading">Getting your kitchen ready…</string>
+
+    <!-- Onboarding -->
+    <string name="onboard_title_1">Your Pantry, Your Recipes!</string>
+    <string name="onboard_desc_1">Add ingredients you have at home and discover what you can cook right now.</string>
+    <string name="onboard_title_2">Reduce Food Waste 🌿</string>
+    <string name="onboard_desc_2">Get alerts before ingredients expire. Cook them before they\'re gone!</string>
+    <string name="onboard_title_3">Make It Fun! ✨</string>
+    <string name="onboard_desc_3">Earn badges, save recipes, and let your chef buddy guide you through every meal.</string>
+    <string name="get_started">Let\'s Cook!</string>
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+
+    <!-- Dashboard -->
+    <string name="greeting">Hi Chef! 👋</string>
+    <string name="dashboard_subtitle">What are we cooking today?</string>
+    <string name="btn_pantry">My Pantry</string>
+    <string name="btn_recipes">Find Recipes</string>
+    <string name="btn_meal_plan">Meal Plan</string>
+    <string name="btn_expiring">Expiring Soon</string>
+    <string name="btn_saved">Saved Recipes</string>
+
+    <!-- Pantry -->
+    <string name="pantry_title">My Pantry</string>
+    <string name="pantry_empty">Your pantry is empty!\nAdd some ingredients to get started.</string>
+    <string name="add_ingredient">+ Add Ingredient</string>
+
+    <!-- Add Ingredient -->
+    <string name="add_ingredient_title">Add Ingredient</string>
+    <string name="hint_name">Ingredient name…</string>
+    <string name="hint_quantity">Quantity (e.g. 2 cups)</string>
+    <string name="hint_expiry">Expiry Date</string>
+    <string name="hint_category">Category</string>
+    <string name="save">Save</string>
+    <string name="ingredient_added">🎉 Ingredient added to pantry!</string>
+
+    <!-- Recipes -->
+    <string name="recipes_title">Recipe Suggestions</string>
+    <string name="recipes_empty">No recipes found.\nTry adding more ingredients!</string>
+    <string name="missing_ingredients">Missing: </string>
+    <string name="using_from_pantry">Using from pantry: </string>
+    <string name="start_cooking">Start Cooking! 🍳</string>
+
+    <!-- Meal Planner -->
+    <string name="meal_planner_title">Weekly Meal Plan</string>
+
+    <!-- Saved -->
+    <string name="saved_title">Saved Recipes ❤️</string>
+    <string name="saved_empty">No saved recipes yet!\nHeart a recipe to save it here.</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile &amp; Settings</string>
+    <string name="pref_dietary">Dietary Preferences</string>
+    <string name="pref_notifications">Expiry Notifications</string>
+    <string name="pref_theme">Cute Theme</string>
+
+    <!-- Expiry Alerts -->
+    <string name="expiry_title">Expiring Soon ⚠️</string>
+    <string name="expiry_empty">Everything looks fresh! 🌟</string>
+
+    <!-- Mascot messages -->
+    <string name="mascot_welcome">Hi! I\'m Chef Chibi! Let\'s cook something yummy! 🍽️</string>
+    <string name="mascot_pantry_empty">Your pantry is lonely… add some ingredients!</string>
+    <string name="mascot_expiring">Uh oh! Something is about to expire. Let\'s use it!</string>
+    <string name="mascot_recipe_found">I found the perfect recipe for you! 🎉</string>
+    <string name="mascot_cooking">You\'re doing amazing! Keep cooking! ⭐</string>
+    <string name="mascot_saved">Recipe saved! Great taste! ❤️</string>
+
+    <!-- Categories -->
+    <string-array name="categories">
+        <item>🥦 Vegetable</item>
+        <item>🥛 Dairy</item>
+        <item>🌶️ Spice</item>
+        <item>🌾 Grain</item>
+        <item>🥩 Protein</item>
+        <item>🍎 Fruit</item>
+        <item>🫙 Other</item>
+    </string-array>
+</resources>

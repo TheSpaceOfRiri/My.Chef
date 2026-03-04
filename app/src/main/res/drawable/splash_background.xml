@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    🎨 PLACEHOLDER — Replace with your actual splash background image.
+
+    To use a real image:
+    1. Add your PNG/JPG to res/drawable/ named "splash_background.png"
+    2. The ImageView in activity_splash.xml already references @drawable/splash_background
+    3. Delete this XML file and replace with your image file of the same name.
+
+    This placeholder shows a warm gradient background.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:startColor="#FF6B35"
+        android:endColor="#FFB347"
+        android:angle="135"
+        android:type="linear"/>
+</shape>

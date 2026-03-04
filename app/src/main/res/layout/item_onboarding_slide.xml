@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SINGLE ONBOARDING SLIDE
+    🎨 Add images in onboard_image ImageView
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <!-- 🎨 SLIDE ILLUSTRATION — set in adapter code per slide -->
+    <ImageView
+        android:id="@+id/onboard_image"
+        android:layout_width="260dp"
+        android:layout_height="260dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_mascot_chibi"
+        android:contentDescription="onboarding illustration"/>
+
+    <TextView
+        android:id="@+id/onboard_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/biscuit_glitch"
+        android:textSize="26sp"
+        android:textColor="@color/text_primary"
+        android:gravity="center"
+        android:layout_marginTop="32dp"
+        android:text="Title"/>
+
+    <TextView
+        android:id="@+id/onboard_desc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/biscuit_glitch"
+        android:textSize="15sp"
+        android:textColor="@color/text_secondary"
+        android:gravity="center"
+        android:lineSpacingMultiplier="1.4"
+        android:layout_marginTop="16dp"
+        android:text="Description"/>
+
+</LinearLayout>

@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    RECIPE DETAIL SCREEN
+    ══════════════════════
+    🎨 CUSTOMIZE:
+    • recipe_hero_image: Set your food photo here
+    • Mascot cheer animation triggers on "Start Cooking" button tap
+-->
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="240dp">
+
+        <com.google.android.material.appbar.CollapsingToolbarLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_scrollFlags="scroll|exitUntilCollapsed"
+            app:contentScrim="@color/primary">
+
+            <!-- 🎨 HERO FOOD IMAGE — set in Java via Glide or set src directly -->
+            <ImageView
+                android:id="@+id/recipe_hero_image"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/recipe_placeholder"
+                android:scaleType="centerCrop"
+                android:contentDescription="recipe hero"
+                app:layout_collapseMode="parallax"/>
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                app:navigationIcon="@drawable/ic_back"
+                app:navigationIconTint="@color/white"
+                app:layout_collapseMode="pin"/>
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Recipe name + bookmark -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView
+                    android:id="@+id/detail_recipe_name"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Tomato Pasta"
+                    android:fontFamily="@font/biscuit_glitch"
+                    android:textSize="24sp"
+                    android:textColor="@color/text_primary"/>
+                <ImageView
+                    android:id="@+id/detail_bookmark"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:src="@drawable/ic_favorite"
+                    android:tint="@color/expiry_danger"
+                    android:contentDescription="bookmark"/>
+            </LinearLayout>
+
+            <!-- Meta chips -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginTop="8dp" android:layout_marginBottom="20dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="⏱️ 25 min" android:fontFamily="@font/biscuit_glitch"
+                    android:textSize="13sp" android:textColor="@color/text_secondary" android:layout_marginEnd="16dp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="⭐ Easy" android:fontFamily="@font/biscuit_glitch"
+                    android:textSize="13sp" android:textColor="@color/text_secondary" android:layout_marginEnd="16dp"/>
+                <TextView android:id="@+id/detail_servings" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🍽️ 2 servings" android:fontFamily="@font/biscuit_glitch"
+                    android:textSize="13sp" android:textColor="@color/text_secondary"/>
+            </LinearLayout>
+
+            <!-- Ingredients section -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Ingredients 🥕"
+                android:fontFamily="@font/biscuit_glitch" android:textSize="18sp"
+                android:textColor="@color/text_primary" android:layout_marginBottom="8dp"/>
+
+            <LinearLayout
+                android:id="@+id/ingredients_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Steps section -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Steps 📋"
+                android:fontFamily="@font/biscuit_glitch" android:textSize="18sp"
+                android:textColor="@color/text_primary" android:layout_marginBottom="8dp"/>
+
+            <LinearLayout
+                android:id="@+id/steps_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="24dp"/>
+
+            <!-- Mascot cheer -->
+            <LinearLayout
+                android:id="@+id/mascot_cheer_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp"
+                android:visibility="gone">
+                <ImageView
+                    android:id="@+id/cheer_mascot"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:src="@drawable/ic_mascot_chibi"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="mascot cheer"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/mascot_cooking"
+                    android:fontFamily="@font/biscuit_glitch"
+                    android:textColor="@color/primary"
+                    android:textSize="14sp"
+                    android:layout_marginStart="12dp"/>
+            </LinearLayout>
+
+            <!-- Start Cooking Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_start_cooking"
+                style="@style/MyChef.Button"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="@string/start_cooking"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
